@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Task Master</string>
+    <string name="add_task">Tambah Tugas</string>
+    <string name="task_title">Judul Tugas</string>
+    <string name="task_description">Deskripsi Tugas</string>
+    <string name="due_date">Tanggal Jatuh Tempo</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Edit</string>
+    <string name="mark_complete">Tandai Selesai</string>
+    <string name="no_tasks">Belum ada tugas. Buat satu untuk memulai!</string>
+    <string name="task_reminder">Pengingat Tugas</string>
+    <string name="reminder_notification">Jangan lupa: %s</string>
+    <string name="set_reminder">Atur Pengingat</string>
+    <string name="reminder_time">Waktu Pengingat</string>
+    <string name="category">Kategori</string>
+    <string name="priority">Prioritas</string>
+    <string name="priority_low">Rendah</string>
+    <string name="priority_medium">Sedang</string>
+    <string name="priority_high">Tinggi</string>
+    <string name="recurring">Berulang</string>
+    <string name="daily">Harian</string>
+    <string name="weekly">Mingguan</string>
+    <string name="monthly">Bulanan</string>
+    <string name="none">Tidak Ada</string>
+    <string name="settings">Pengaturan</string>
+    <string name="dark_mode">Mode Gelap</string>
+    <string name="language">Bahasa</string>
+    <string name="english">English</string>
+    <string name="indonesian">Bahasa Indonesia</string>
+    <string name="delete_all_tasks">Hapus Semua Tugas</string>
+    <string name="confirm_delete_all">Apakah Anda yakin ingin menghapus semua tugas?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+</resources>
